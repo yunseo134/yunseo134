@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>이윤서 | 웹프로그래밍 포트폴리오</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="css/template.css" rel="stylesheet">
+    <link href="css/portfolio.css" rel="stylesheet">
+</head>
+<body>
+    <nav class="portfolio-nav" aria-label="주 메뉴">
+        <a href="#about">소개</a>
+        <a href="#projects">프로젝트</a>
+        <a href="#skills">사용 기술</a>
+    </nav>
+
+    <main>
+        <div id="lead">
+            <div id="lead-content">
+                <h1>이윤서</h1>
+                <h2>웹프로그래밍 포트폴리오</h2>
+                <a href="#projects" class="btn-rounded-white">프로젝트 보기</a>
+            </div>
+            <div id="lead-overlay"></div>
+        </div>
+
+        <section id="about" aria-labelledby="about-title">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-4">
+                        <h2 class="heading" id="about-title">소개</h2>
+                    </div>
+                    <div class="col-md-8">
+                        <p>한경국립대학교에서 컴퓨터공학을 전공하고 있는 이윤서입니다. 웹프로그래밍 수업에서 공공 API 데이터를 화면에 표시하고, 지도와 PWA를 적용한 웹 앱을 만들었습니다.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="background-alt" aria-labelledby="projects-title">
+            <div class="container">
+                <h2 class="heading" id="projects-title">프로젝트</h2>
+                <div class="row g-3">
+                    <div class="col-md-4">
+                        <article class="card portfolio-card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title">Air Pollution Inquiry Mashup</h3>
+                                <p class="card-text">공공 API에서 대기오염 측정 정보를 조회하고, 선택한 지역의 측정소별 데이터를 화면에서 확인할 수 있는 웹 앱입니다.</p>
+                                <a class="btn btn-outline-primary" href="https://lys23-5.netlify.app/">대기오염 조회 열기</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card portfolio-card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title">서울시 문화행사 알리미 PWA</h3>
+                                <p class="card-text">공연 분야별로 서울시 문화행사를 검색하고 포스터, 공연 기간, 공연장을 확인합니다. PC와 휴대폰에 설치할 수 있습니다.</p>
+                                <a class="btn btn-outline-primary" href="https://lys24-2.netlify.app/">문화행사 알리미 열기</a>
+                            </div>
+                        </article>
+                    </div>
+                    <div class="col-md-4">
+                        <article class="card portfolio-card h-100">
+                            <div class="card-body">
+                                <h3 class="card-title">서울시 공공도서관 검색 Mashup</h3>
+                                <p class="card-text">서울시 공공도서관 정보를 검색하고, Kakao Map에서 도서관 위치와 상세 정보를 확인할 수 있는 웹 앱입니다.</p>
+                                <a class="btn btn-outline-primary" href="https://lys22-5.netlify.app/">공공도서관 검색 열기</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="skills" aria-labelledby="skills-title">
+            <h2 class="heading" id="skills-title">사용 기술</h2>
+            <ul>
+                <li>HTML</li>
+                <li>CSS</li>
+                <li>JavaScript</li>
+                <li>Bootstrap</li>
+                <li>공공 API</li>
+                <li>Kakao Maps</li>
+                <li>Netlify Functions</li>
+                <li>PWA</li>
+            </ul>
+        </section>
+    </main>
+
+    <p class="student-info">2025540068_이윤서</p>
+</body>
+</html>

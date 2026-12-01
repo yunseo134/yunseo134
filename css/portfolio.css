@@ -1,0 +1,80 @@
+body {
+    font-family: system-ui, sans-serif;
+}
+
+.portfolio-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    padding: 0.85rem 1rem;
+}
+
+.portfolio-nav a {
+    color: #244563;
+    font-weight: 600;
+}
+
+#lead {
+    height: 70vh;
+    min-height: 24rem;
+    padding: 0;
+    background-position: center;
+}
+
+#lead-overlay {
+    background: rgba(17, 52, 82, 0.86);
+}
+
+#lead-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: min(100% - 2rem, 50rem);
+}
+
+#lead-content h2 {
+    margin: 0.65rem 0 1.75rem;
+    color: #ebf4fa;
+    font-size: clamp(1.25rem, 4vw, 2.1rem);
+}
+
+.portfolio-card {
+    text-align: left;
+}
+
+.portfolio-card .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.6rem;
+}
+
+.portfolio-card h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    line-height: 1.4;
+}
+
+.portfolio-card p {
+    margin: 0 0 0.35rem;
+    color: #3e4c59;
+}
+
+.portfolio-card a {
+    margin-top: auto;
+}
+
+.student-info {
+    position: fixed;
+    bottom: 0.6rem;
+    left: 0.6rem;
+    margin: 0;
+    padding: 0.35rem 0.6rem;
+    border-radius: 0.25rem;
+    background: #fff;
+    color: #172936;
+    font-size: 0.8rem;
+    z-index: 10;
+}
